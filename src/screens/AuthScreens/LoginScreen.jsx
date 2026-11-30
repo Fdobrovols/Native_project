@@ -154,7 +154,7 @@ const styles = StyleSheet.create({
         flex: 2,
         resizeMode: 'cover',
         justifyContent: 'space-between',
-        width: '28%',
+        width: '22"%',
         height: '70%',
     },
     form: {
