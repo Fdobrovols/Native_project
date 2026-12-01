@@ -92,7 +92,7 @@ const styles = StyleSheet.create({
     postPhotoWrap: {
         width: '60%',
         height: 200,
-        backgroundColor: '#255241',
+        backgroundColor: '#308d40',
         borderRadius: 2,
     },
     postPhoto: {
