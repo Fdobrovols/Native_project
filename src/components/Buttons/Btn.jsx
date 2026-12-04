@@ -15,7 +15,7 @@ export default function Btn({ text, onPress, disabled, style, styleTitle }) {
 
 const styles = StyleSheet.create({
     button: {
-        height: 3,
+        height: 2,
         backgroundColor: '#817d9d',
         borderRadius: 16,
         marginTop: 5,
