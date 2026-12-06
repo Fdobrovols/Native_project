@@ -159,7 +159,7 @@ const styles = StyleSheet.create({
     },
     form: {
         position: 'relative',
-        paddingTop: 17,
+        paddingTop: 15,
         paddingBottom: 32,
         paddingHorizontal: 15,
         borderTopStartRadius: 17,
