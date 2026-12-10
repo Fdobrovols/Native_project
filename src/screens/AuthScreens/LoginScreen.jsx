@@ -163,7 +163,7 @@ const styles = StyleSheet.create({
         paddingBottom: 32,
         paddingHorizontal: 15,
         borderTopStartRadius: 17,
-        borderTopEndRadius: 25,
+        borderTopEndRadius: 22,
         backgroundColor: '#579143',
         fontFamily: 'sans-serif',
         fontSize: 16,
