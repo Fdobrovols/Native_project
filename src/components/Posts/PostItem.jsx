@@ -138,6 +138,6 @@ const styles = StyleSheet.create({
         color: '#719938',
     },
     locationIcon: {
-        color: '#48348a',
+        color: '#4db128',
     },
 });
