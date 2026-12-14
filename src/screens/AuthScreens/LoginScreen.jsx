@@ -166,7 +166,7 @@ const styles = StyleSheet.create({
         borderTopEndRadius: 22,
         backgroundColor: '#579143',
         fontFamily: 'sans-serif',
-        fontSize: 16,
+        fontSize: 12,
     },
     formTitle: {
         fontFamily: 'serif',
