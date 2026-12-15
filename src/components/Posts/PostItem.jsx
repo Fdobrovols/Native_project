@@ -135,7 +135,7 @@ const styles = StyleSheet.create({
         textDecorationLine: 'revert',
     },
     postIcon: {
-        color: '#719938',
+        color: '#38997c',
     },
     locationIcon: {
         color: '#4db128',
