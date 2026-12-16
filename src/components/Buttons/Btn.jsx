@@ -17,7 +17,7 @@ const styles = StyleSheet.create({
     button: {
         height: 2,
         backgroundColor: '#9ad20d',
-        borderRadius: 16,
+        borderRadius: 12,
         marginTop: 5,
         alignItems: 'right',
         padding: 5,
