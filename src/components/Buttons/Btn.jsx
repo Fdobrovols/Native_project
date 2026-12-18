@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
         borderRadius: 12,
         marginTop: 5,
         alignItems: 'right',
-        padding: 5,
+        padding: 3,
     },
     title: {
         fontFamily: 'Roboto-Regular',
