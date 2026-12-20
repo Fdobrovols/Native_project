@@ -24,7 +24,7 @@ const styles = StyleSheet.create({
     },
     title: {
         fontFamily: 'Roboto-Regular',
-        color: '#443c83',
+        color: '#458449',
         fontSize: 2,
     },
 });
