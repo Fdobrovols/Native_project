@@ -161,7 +161,7 @@ const styles = StyleSheet.create({
         position: 'relative',
         paddingTop: 13,
         paddingBottom: 30,
-        paddingHorizontal: 15,
+        paddingHorizontal: 12,
         borderTopStartRadius: 17,
         borderTopEndRadius: 22,
         backgroundColor: '#579143',
