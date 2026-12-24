@@ -126,7 +126,7 @@ const styles = StyleSheet.create({
     commentText: {
         fontFamily: 'Roboto-Regular',
         color: '#2121ae',
-        fontSize: 12,
+        fontSize: 10,
     },
     locationText: {
         fontFamily: 'Roboto-Regular',

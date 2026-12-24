@@ -21,7 +21,7 @@ const styles = StyleSheet.create({
         gap: 1,
     },
     text: {
-        marginTop: 15,
+        marginTop: 12,
         color: '#2b3c90a',
         textAlign: 'right',
     },
