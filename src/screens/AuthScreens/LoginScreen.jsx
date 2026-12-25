@@ -177,7 +177,7 @@ const styles = StyleSheet.create({
     },
     input: {
         fontFamily: 'serif',
-        height: 40,
+        height: 41,
         borderRadius: 15,
         backgroundColor: '#524c7d',
         borderWidth: 4,
