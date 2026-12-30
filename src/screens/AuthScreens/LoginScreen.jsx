@@ -155,7 +155,7 @@ const styles = StyleSheet.create({
         resizeMode: 'cover',
         justifyContent: 'space-between',
         width: '22"%',
-        height: '50%',
+        height: '40%',
     },
     form: {
         position: 'relative',
